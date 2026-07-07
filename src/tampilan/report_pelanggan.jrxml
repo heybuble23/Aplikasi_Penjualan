@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="0df3e779-462f-40b1-97e1-02b8216a1495">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT
+     pelanggan.`id` AS pelanggan_id,
+     pelanggan.`nmplg` AS pelanggan_nmplg,
+     pelanggan.`jenis` AS pelanggan_jenis,
+     pelanggan.`telepon` AS pelanggan_telepon,
+     pelanggan.`alamat` AS pelanggan_alamat
+FROM
+     `pelanggan` pelanggan]]>
+	</queryString>
+	<field name="pelanggan_id" class="java.lang.String"/>
+	<field name="pelanggan_jenis" class="java.lang.String"/>
+	<field name="pelanggan_nmplg" class="java.lang.String"/>
+	<field name="pelanggan_telepon" class="java.lang.String"/>
+	<field name="pelanggan_alamat" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="14" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="67" splitType="Stretch">
+			<staticText>
+				<reportElement x="148" y="0" width="246" height="32" uuid="249c6d3b-5120-4388-afab-b33f5db390f1"/>
+				<textElement>
+					<font size="20" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Laporan Data Pelanggan]]></text>
+			</staticText>
+			<line>
+				<reportElement x="0" y="39" width="555" height="1" uuid="69664b75-268c-4dc2-8e67-9fcc5cda199e"/>
+			</line>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="26" splitType="Stretch">
+			<staticText>
+				<reportElement x="11" y="4" width="84" height="20" uuid="a73f255a-e639-4050-8bd4-4f4dcab52b39"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ID Pelanggan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="109" y="6" width="100" height="20" uuid="b68e66e3-f224-484e-ba5e-c1323d33754b"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nama Pelanggan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="239" y="6" width="87" height="20" uuid="48d78d7e-bbca-44f2-9005-6d2572519f9a"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Jenis Kelamin]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="339" y="4" width="72" height="20" uuid="55eac633-9fe9-4c26-89eb-a8bfd1e72bd2"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Telepon]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="430" y="4" width="113" height="20" uuid="747219b4-6ae7-4fac-8fbe-3b6c45987663"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Alamat Pelanggan]]></text>
+			</staticText>
+			<line>
+				<reportElement x="0" y="0" width="1" height="54" uuid="787d1cc3-4f8b-471d-a8a2-07d410d569ef"/>
+			</line>
+			<line>
+				<reportElement x="95" y="4" width="1" height="50" uuid="4c34571c-22d4-492d-a882-e323fc97260a"/>
+			</line>
+			<line>
+				<reportElement x="221" y="6" width="1" height="48" uuid="665c2bed-a9f8-4345-818e-7e9a820e15b8"/>
+			</line>
+			<line>
+				<reportElement x="326" y="6" width="1" height="50" uuid="fd981c46-c2c8-439e-acb8-694d3ec525af"/>
+			</line>
+			<line>
+				<reportElement x="411" y="6" width="1" height="48" uuid="50b29fea-4809-4941-8e6f-1a3e2ab010f7"/>
+			</line>
+			<line>
+				<reportElement x="554" y="6" width="1" height="52" uuid="03d822c3-2ceb-478d-946d-54f2747a8990"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="32" splitType="Stretch">
+			<textField>
+				<reportElement x="109" y="8" width="100" height="20" uuid="f8ca1922-b4db-4fd3-b0dc-e4a65315fe63"/>
+				<textElement>
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{pelanggan_nmplg}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="11" y="8" width="73" height="20" uuid="aba6b64c-9f54-4dd0-b56e-b4364323f711"/>
+				<textElement>
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{pelanggan_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="239" y="8" width="73" height="20" uuid="611f5ef6-1feb-4e1c-905d-86ad4b7f7d36"/>
+				<textElement>
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{pelanggan_jenis}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="339" y="8" width="56" height="20" uuid="f13900df-5e52-46c6-b44f-a7d2a2fa749a"/>
+				<textElement>
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{pelanggan_telepon}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="430" y="8" width="113" height="20" uuid="f0fb87a9-2295-4319-9a4c-d402e034253f"/>
+				<textElement>
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{pelanggan_alamat}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
